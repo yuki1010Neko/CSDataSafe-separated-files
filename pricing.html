@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS DataSafe Pricing - Simple, Transparent Pricing</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo">
+        <span class="cs">CS</span><span class="datasafe">DATASAFE</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="Solutions.html">Solutions</a></li>
+        <li><a href="Pricing.html">Pricing</a></li>
+        <li><a href="Industries.html">Industries</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <a href="#contact" class="cta-button">Get Quote</a>
+    </nav>
+  </header>
+
+  <section class="pricing-hero">
+    <div class="container">
+      <h1>Simple, Transparent Pricing</h1>
+      <p class="pricing-hero-subtitle">
+        No hidden fees. No confusing bundles. Just clear pricing for the cybersecurity protection your business needs.
+      </p>
+      <div class="pricing-calculator">
+        <h3>Quick Estimate</h3>
+        <div class="calculator-row">
+          <span>Workstations:</span>
+          <input type="number" class="calculator-input" id="workstations" placeholder="10" min="1" max="500">
+        </div>
+        <div class="calculator-row">
+          <span>Servers:</span>
+          <input type="number" class="calculator-input" id="servers" placeholder="2" min="0" max="50">
+        </div>
+        <div class="calculator-row">
+          <span>Management:</span>
+          <select class="calculator-input" id="management" style="width: 150px;">
+            <option value="self">Self‑Managed</option>
+            <option value="managed">Calsoft‑Managed</option>
+          </select>
+        </div>
+        <div class="estimate-result" id="estimate">
+          Monthly Estimate: $XXX ‑ $XXX
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="management-options" id="overview">
+    <div class="container">
+      <div class="section-header">
+        <h2>Choose Your Management Level</h2>
+        <p>Get the CS DataSafe platform with the level of support that fits your team</p>
+      </div>
+      <div class="management-grid">
+        <div class="management-card">
+          <div class="management-icon">👨‍💻</div>
+          <h3>Self‑Managed</h3>
+          <p>Your IT team operates the CS DataSafe platform</p>
+          <div class="feature-list">
+            <div class="feature-item">Complete platform access and training</div>
+            <div class="feature-item">Your team handles alerts and maintenance</div>
+            <div class="feature-item">24/7 technical support included</div>
+            <div class="feature-item">Perfect for organizations with IT capabilities</div>
+            <div class="feature-item">Lower monthly costs</div>
+          </div>
+          <div>
+            <strong>Starting at $25/device/month</strong>
+          </div>
+        </div>
+        <div class="management-card">
+          <div class="management-icon">🛡️</div>
+          <h3>Calsoft‑Managed</h3>
+          <p>We operate everything for you using CS DataSafe</p>
+          <div class="feature-list">
+            <div class="feature-item">24/7 monitoring and response by our experts</div>
+            <div class="feature-item">Proactive maintenance and optimization</div>
+            <div class="feature-item">Incident investigation and guided remediation</div>
+            <div class="feature-item">Perfect for businesses without dedicated IT</div>
+            <div class="feature-item">Complete peace of mind</div>
+          </div>
+          <div>
+            <strong>Platform + $20/device/month</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-section" id="workstations">
+    <div class="container">
+      <div class="section-header">
+        <h2>Workstation Protection Pricing</h2>
+        <p>Comprehensive endpoint security for all your computers and laptops</p>
+      </div>
+      <div class="pricing-comparison">
+        <div class="comparison-header">
+          <h3>Workstation Security Tiers</h3>
+          <p>Choose the level of protection that matches your risk tolerance</p>
+        </div>
+        <div class="tier-grid">
+          <div class="tier-column">
+            <div class="tier-name">Basic</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Managed monitoring & patching</div>
+              <div class="tier-feature">✓ Vulnerability scanning</div>
+              <div class="tier-feature">✓ Basic threat detection</div>
+              <div class="tier-feature">✓ Monthly security reporting</div>
+              <div class="tier-feature">✓ Email support</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$25/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$45/month</div>
+              </div>
+            </div>
+          </div>
+          <div class="tier-column popular">
+            <div class="tier-name">Standard</div>
+            <div class="popular-badge">⭐ Most Popular</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Everything in Basic</div>
+              <div class="tier-feature">✓ Advanced threat detection (EDR)</div>
+              <div class="tier-feature">✓ Behavioral analysis</div>
+              <div class="tier-feature">✓ Incident investigation tools</div>
+              <div class="tier-feature">✓ Priority support</div>
+              <div class="tier-feature">✓ Optional MDR add‑on available</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$45/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$75/month</div>
+              </div>
+            </div>
+          </div>
+          <div class="tier-column">
+            <div class="tier-name">Premium</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Everything in Standard</div>
+              <div class="tier-feature">✓ 1 TB endpoint backup included</div>
+              <div class="tier-feature">✓ Guided restore assistance</div>
+              <div class="tier-feature">✓ Quarterly security reviews</div>
+              <div class="tier-feature">✓ Advanced compliance reporting</div>
+              <div class="tier-feature">✓ Priority incident response</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$65/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$95/month</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-section" id="servers">
+    <div class="container">
+      <div class="section-header">
+        <h2>Server Protection Pricing</h2>
+        <p>Enterprise‑grade security for your critical business servers</p>
+      </div>
+      <div class="pricing-comparison">
+        <div class="comparison-header">
+          <h3>Server Security Tiers</h3>
+          <p>Protect your most valuable business assets with comprehensive server security</p>
+        </div>
+        <div class="tier-grid">
+          <div class="tier-column">
+            <div class="tier-name">Basic</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Managed RMM & monitoring</div>
+              <div class="tier-feature">✓ Vulnerability & AD scanning</div>
+              <div class="tier-feature">✓ Backup monitoring</div>
+              <div class="tier-feature">✓ Monthly reporting</div>
+              <div class="tier-feature">✓ Performance monitoring</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$75/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$125/month</div>
+              </div>
+            </div>
+          </div>
+          <div class="tier-column popular">
+            <div class="tier-name">Standard</div>
+            <div class="popular-badge">⭐ Most Popular</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Everything in Basic</div>
+              <div class="tier-feature">✓ Server‑grade EDR</div>
+              <div class="tier-feature">✓ Advanced threat hunting</div>
+              <div class="tier-feature">✓ Incident remediation guidance</div>
+              <div class="tier-feature">✓ Optional MDR add‑on available</div>
+              <div class="tier-feature">✓ Priority support</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$125/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$195/month</div>
+              </div>
+            </div>
+          </div>
+          <div class="tier-column">
+            <div class="tier-name">Premium</div>
+            <div class="tier-features">
+              <div class="tier-feature">✓ Everything in Standard</div>
+              <div class="tier-feature">✓ 2 TB managed off‑site backup</div>
+              <div class="tier-feature">✓ DR run‑book creation</div>
+              <div class="tier-feature">✓ Restore & recovery assistance</div>
+              <div class="tier-feature">✓ Quarterly security assessments</div>
+              <div class="tier-feature">✓ Dedicated security engineer</div>
+            </div>
+            <div class="management-pricing">
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Self‑Managed</div>
+                  <div class="pricing-details">You handle alerts & maintenance</div>
+                </div>
+                <div class="pricing-amount">$175/month</div>
+              </div>
+              <div class="pricing-row">
+                <div>
+                  <div class="pricing-label">Calsoft‑Managed</div>
+                  <div class="pricing-details">We handle everything</div>
+                </div>
+                <div class="pricing-amount">$275/month</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="additional-services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Additional Platform Services</h2>
+        <p>Expand your protection with these optional add‑on services</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">📧</div>
+          <h3>Email Security</h3>
+          <p>Advanced threat protection for Microsoft 365 and Google Workspace</p>
+          <div class="service-price">$8/user/month</div>
+          <ul>
+            <li>Advanced threat protection</li>
+            <li>Anti‑phishing and safe links</li>
+            <li>Email encryption</li>
+            <li>DLP policies</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💾</div>
+          <h3>Email Backup</h3>
+          <p>Complete email backup and recovery for business continuity</p>
+          <div class="service-price">$5/user/month</div>
+          <ul>
+            <li>Unlimited email backup</li>
+            <li>Point‑in‑time recovery</li>
+            <li>eDiscovery capabilities</li>
+            <li>Compliance reporting</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔒</div>
+          <h3>MDR Add‑On</h3>
+          <p>24/7 managed detection and response service</p>
+          <div class="service-price">+$25/device/month</div>
+          <ul>
+            <li>24/7 SOC monitoring</li>
+            <li>Threat hunting</li>
+            <li>Incident response</li>
+            <li>Forensic analysis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="enterprise-section" id="enterprise">
+    <div class="container">
+      <h2>Enterprise Solutions</h2>
+      <p>
+        For organizations with 500+ employees, we offer custom enterprise packages with volume discounts, dedicated support, and advanced compliance features.
+      </p>
+      <div class="enterprise-features">
+        <div class="enterprise-feature">
+          <div>🏢</div>
+          <h4>Volume Discounts</h4>
+          <p>Significant savings for large deployments with custom pricing based on your specific needs.</p>
+        </div>
+        <div class="enterprise-feature">
+          <div>👨‍💼</div>
+          <h4>Dedicated Support</h4>
+          <p>Assigned customer success manager and priority technical support with SLA guarantees.</p>
+        </div>
+        <div class="enterprise-feature">
+          <div>📋</div>
+          <h4>Advanced Compliance</h4>
+          <p>Enhanced reporting, audit trails, and compliance frameworks for regulated industries.</p>
+        </div>
+      </div>
+      <div>
+        <a href="#" class="cta-button">Contact Enterprise Sales</a>
+      </div>
+    </div>
+  </section>
+
+   <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+            <a href="solutions.html">Solutions</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="industries.html">Industries</a>
+            <a href="about.html">About</a>
+
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <a href="#">Security Status</a>
+          <a href="#">Knowledge Base</a>
+          <a href="#">Submit Ticket</a>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security Practices</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>📞 (555) 123-4567</p>
+          <p>✉️ sales@csdatasafe.com</p>
+          <p>📍 Your Business Address</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 CS DataSafe. All rights reserved. | A Calsoft Systems Company</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
